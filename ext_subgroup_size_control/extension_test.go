@@ -173,7 +173,7 @@ func TestDeviceSubgroupControlCreateInfo_Options(t *testing.T) {
 	require.Equal(t, expectedDevice.Handle(), device.Device().Handle())
 }
 
-func TestPhysicalDeviceSamplerFilterMinmaxOutData(t *testing.T) {
+func TestPhysicalDeviceSubgroupSizeControlProperties(t *testing.T) {
 	ctrl := gomock.NewController(t)
 	defer ctrl.Finish()
 
