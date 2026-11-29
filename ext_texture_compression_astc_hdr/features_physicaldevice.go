@@ -12,7 +12,15 @@ import (
 	"github.com/vkngwrapper/core/v3/common"
 )
 
+// PhysicalDeviceTextureCompressionASTCHDRFeatures describes ASTC HDR features that can be
+// supported by an implementation
+//
+// https://docs.vulkan.org/refpages/latest/refpages/source/VkPhysicalDeviceTextureCompressionASTCHDRFeatures.html
 type PhysicalDeviceTextureCompressionASTCHDRFeatures struct {
+	// TextureCompressionASTCHDR indicaters whether all of the ASTC HDR compressed texture formats
+	// are supported. If this feature is enabled, then the core1_0.FormatFeatureSampledImage,
+	// core1_0.FormatFeatureBlitSource, and core1_0.FormatFeatureSampledImageFilterLinear features
+	// must be supported in OptimalTilingFeatures for all of the formats added by this extension.
 	TextureCompressionASTCHDR bool
 
 	common.NextOutData
