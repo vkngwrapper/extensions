@@ -6,6 +6,8 @@ package ext_host_query_reset_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoResetQueryPoolEXT
+
 void cgoResetQueryPoolEXT(PFN_vkResetQueryPoolEXT fn, VkDevice device, VkQueryPool queryPool, uint32_t firstQuery, uint32_t queryCount) {
 	fn(device, queryPool, firstQuery, queryCount);
 }

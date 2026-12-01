@@ -4,6 +4,9 @@ package khr_get_surface_capabilities2_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoGetPhysicalDeviceSurfaceCapabilities2KHR
+#cgo noescape cgoGetPhysicalDeviceSurfaceFormats2KHR
+
 VkResult cgoGetPhysicalDeviceSurfaceCapabilities2KHR(PFN_vkGetPhysicalDeviceSurfaceCapabilities2KHR fn, VkPhysicalDevice physicalDevice, VkPhysicalDeviceSurfaceInfo2KHR *pSurfaceInfo, VkSurfaceCapabilities2KHR *pSurfaceCapabilities) {
 	return fn(physicalDevice, pSurfaceInfo, pSurfaceCapabilities);
 }

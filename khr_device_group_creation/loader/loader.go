@@ -4,6 +4,8 @@ package khr_device_group_creation_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoEnumeratePhysicalDeviceGroupsKHR
+
 VkResult cgoEnumeratePhysicalDeviceGroupsKHR(PFN_vkEnumeratePhysicalDeviceGroupsKHR fn, VkInstance instance, uint32_t *pPhysicalDeviceGroupCount, VkPhysicalDeviceGroupPropertiesKHR *pPhysicalDeviceGroupProperties) {
 	return fn(instance, pPhysicalDeviceGroupCount, pPhysicalDeviceGroupProperties);
 }

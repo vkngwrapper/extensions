@@ -6,6 +6,9 @@ package khr_bind_memory2_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoBindBufferMemory2KHR
+#cgo noescape cgoBindImageMemory2KHR
+
 VkResult cgoBindBufferMemory2KHR(PFN_vkBindBufferMemory2KHR fn, VkDevice device, uint32_t bindInfoCount, VkBindBufferMemoryInfoKHR *pBindInfos) {
 	return fn(device, bindInfoCount, pBindInfos);
 }

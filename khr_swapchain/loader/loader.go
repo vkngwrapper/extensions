@@ -6,6 +6,16 @@ package khr_swapchain_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoAcquireNextImageKHR
+#cgo noescape cgoCreateSwapchainKHR
+#cgo noescape cgoDestroySwapchainKHR
+#cgo noescape cgoGetSwapchainImagesKHR
+#cgo noescape cgoQueuePresentKHR
+#cgo noescape cgoSwapchainAcquireNextImage2KHR
+#cgo noescape cgoSwapchainGetDeviceGroupPresentCapabilitiesKHR
+#cgo noescape cgoSwapchainGetDeviceGroupSurfacePresentModesKHR
+#cgo noescape cgoSwapchainGetPhysicalDevicePresentRectanglesKHR
+
 VkResult cgoAcquireNextImageKHR(PFN_vkAcquireNextImageKHR fn, VkDevice device, VkSwapchainKHR swapchain, uint64_t timeout, VkSemaphore semaphore, VkFence fence, uint32_t* pImageIndex) {
 	return fn(device, swapchain, timeout, semaphore, fence, pImageIndex);
 }

@@ -4,6 +4,10 @@ package khr_get_memory_requirements2_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoGetBufferMemoryRequirements2KHR
+#cgo noescape cgoGetImageMemoryRequirements2KHR
+#cgo noescape cgoGetImageSparseMemoryRequirements2KHR
+
 void cgoGetBufferMemoryRequirements2KHR(PFN_vkGetBufferMemoryRequirements2 fn, VkDevice device, VkBufferMemoryRequirementsInfo2KHR *pInfo, VkMemoryRequirements2KHR *pMemoryRequirements) {
 	fn(device, pInfo, pMemoryRequirements);
 }

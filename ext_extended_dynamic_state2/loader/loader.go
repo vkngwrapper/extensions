@@ -4,6 +4,12 @@ package ext_extended_dynamic_state2_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoCmdSetDepthBiasEnableEXT
+#cgo noescape cgoCmdSetLogicOpEXT
+#cgo noescape cgoCmdSetPatchControlPointsEXT
+#cgo noescape cgoCmdSetPrimitiveRestartEnableEXT
+#cgo noescape cgoCmdSetRasterizerDiscardEnableEXT
+
 void cgoCmdSetDepthBiasEnableEXT(PFN_vkCmdSetDepthBiasEnableEXT fn, VkCommandBuffer commandBuffer, VkBool32 depthBiasEnable) {
 	fn(commandBuffer, depthBiasEnable);
 }

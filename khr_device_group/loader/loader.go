@@ -4,6 +4,14 @@ package khr_device_group_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoCmdDispatchBaseKHR
+#cgo noescape cgoCmdSetDeviceMaskKHR
+#cgo noescape cgoGetDeviceGroupPeerMemoryFeaturesKHR
+#cgo noescape cgoGetDeviceGroupPresentCapabilitiesKHRDeviceGroup
+#cgo noescape cgoGetDeviceGroupSurfacePresentModesKHRDeviceGroup
+#cgo noescape cgoGetPhysicalDevicePresentRectanglesKHRDeviceGroup
+#cgo noescape cgoAcquireNextImage2KHRDeviceGroup
+
 void cgoCmdDispatchBaseKHR(PFN_vkCmdDispatchBaseKHR fn, VkCommandBuffer commandBuffer, uint32_t baseGroupX, uint32_t baseGroupY, uint32_t baseGroupZ, uint32_t groupCountX, uint32_t groupCountY, uint32_t groupCountZ) {
 	fn(commandBuffer, baseGroupX, baseGroupY, baseGroupZ, groupCountX, groupCountY, groupCountZ);
 }

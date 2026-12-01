@@ -4,6 +4,10 @@ package khr_timeline_semaphore_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoGetSemaphoreCounterValueKHR
+#cgo noescape cgoSignalSemaphoreKHR
+#cgo noescape cgoWaitSemaphoresKHR
+
 VkResult cgoGetSemaphoreCounterValueKHR(PFN_vkGetSemaphoreCounterValueKHR fn, VkDevice device, VkSemaphore semaphore, uint64_t *pValue) {
 	return fn(device, semaphore, pValue);
 }

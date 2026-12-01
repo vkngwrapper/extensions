@@ -6,6 +6,9 @@ package khr_dynamic_rendering_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoCmdBeginRenderingKHR
+#cgo noescape cgoCmdEndRenderingKHR
+
 void cgoCmdBeginRenderingKHR(PFN_vkCmdBeginRenderingKHR fn, VkCommandBuffer commandBuffer, VkRenderingInfoKHR *pRenderingInfo) {
 	fn(commandBuffer, pRenderingInfo);
 }

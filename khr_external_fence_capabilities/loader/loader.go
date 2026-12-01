@@ -4,6 +4,8 @@ package khr_external_fence_capabilities_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoGetPhysicalDeviceExternalFencePropertiesKHR
+
 void cgoGetPhysicalDeviceExternalFencePropertiesKHR(PFN_vkGetPhysicalDeviceExternalFencePropertiesKHR fn, VkPhysicalDevice physicalDevice, VkPhysicalDeviceExternalFenceInfoKHR *pExternalFenceInfo, VkExternalFencePropertiesKHR *pExternalFenceProperties) {
 	fn(physicalDevice, pExternalFenceInfo, pExternalFenceProperties);
 }

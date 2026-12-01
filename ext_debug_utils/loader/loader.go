@@ -4,6 +4,18 @@ package ext_debug_utils_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoCreateDebugUtilsMessengerEXT
+#cgo noescape cgoDestroyDebugUtilsMessengerEXT
+#cgo noescape cgoCmdBeginDebugUtilsLabelEXT
+#cgo noescape cgoCmdEndDebugUtilsLabelEXT
+#cgo noescape cgoCmdInsertDebugUtilsLabelEXT
+#cgo noescape cgoQueueBeginDebugUtilsLabelEXT
+#cgo noescape cgoQueueEndDebugUtilsLabelEXT
+#cgo noescape cgoQueueInsertDebugUtilsLabelEXT
+#cgo noescape cgoSetDebugUtilsObjectNameEXT
+#cgo noescape cgoSetDebugUtilsObjectTagEXT
+#cgo noescape cgoSubmitDebugUtilsMessageEXT
+
 VkResult cgoCreateDebugUtilsMessengerEXT(PFN_vkCreateDebugUtilsMessengerEXT fn, VkInstance instance, VkDebugUtilsMessengerCreateInfoEXT *pCreateInfo, VkAllocationCallbacks *pAllocator, VkDebugUtilsMessengerEXT* pDebugMessenger) {
 	return fn(instance, pCreateInfo, pAllocator, pDebugMessenger);
 }

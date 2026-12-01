@@ -7,6 +7,11 @@ package ext_full_screen_exclusive_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoAcquireFullScreenExclusiveModeEXT
+#cgo noescape cgoGetPhysicalDeviceSurfacePresentModes2EXT
+#cgo noescape cgoReleaseFullScreenExclusiveModeEXT
+#cgo noescape cgoGetDeviceGroupSurfacePresentModes2EXT
+
 VkResult cgoAcquireFullScreenExclusiveModeEXT(PFN_vkAcquireFullScreenExclusiveModeEXT fn, VkDevice device, VkSwapchainKHR swapchain) {
 	return fn(device, swapchain);
 }
