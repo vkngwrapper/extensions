@@ -4,6 +4,9 @@ package khr_sampler_ycbcr_conversion_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoCreateSamplerYcbcrConversionKHR
+#cgo noescape cgoDestroySamplerYcbcrConversionKHR
+
 VkResult cgoCreateSamplerYcbcrConversionKHR(PFN_vkCreateSamplerYcbcrConversionKHR fn, VkDevice device, VkSamplerYcbcrConversionCreateInfoKHR *pCreateInfo, VkAllocationCallbacks *pAllocator, VkSamplerYcbcrConversionKHR *pYcbcrConversion) {
 	return fn(device, pCreateInfo, pAllocator, pYcbcrConversion);
 }

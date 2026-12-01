@@ -6,6 +6,10 @@ package khr_maintenance4_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoGetDeviceBufferMemoryRequirmentsKHR
+#cgo noescape cgoGetDeviceImageMemoryRequirementsKHR
+#cgo noescape cgoGetDeviceImageSparseMemoryRequirementsKHR
+
 void cgoGetDeviceBufferMemoryRequirmentsKHR(PFN_vkGetDeviceBufferMemoryRequirementsKHR fn, VkDevice device, VkDeviceBufferMemoryRequirementsKHR *pInfo, VkMemoryRequirements2 *pMemoryRequirements) {
 	fn(device, pInfo, pMemoryRequirements);
 }

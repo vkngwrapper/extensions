@@ -6,6 +6,23 @@ package khr_acceleration_structure_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoBuildAccelerationStructuresKHR
+#cgo noescape cgoCmdBuildAccelerationStructuresIndirectKHR
+#cgo noescape cgoCmdBuildAccelerationStructuresKHR
+#cgo noescape cgoCmdCopyAccelerationStructureKHR
+#cgo noescape cgoCmdCopyAccelerationStructureToMemoryKHR
+#cgo noescape cgoCmdCopyMemoryToAccelerationStructureKHR
+#cgo noescape cgoCmdWriteAccelerationStructuresPropertiesKHR
+#cgo noescape cgoCopyAccelerationStructureKHR
+#cgo noescape cgoCopyAccelerationStructureToMemoryKHR
+#cgo noescape cgoCopyMemoryToAccelerationStructureKHR
+#cgo noescape cgoCreateAccelerationStructureKHR
+#cgo noescape cgoDestroyAccelerationStructureKHR
+#cgo noescape cgoGetAccelerationStructureBuildSizesKHR
+#cgo noescape cgoGetAccelerationStructureDeviceAddressKHR
+#cgo noescape cgoGetDeviceAccelerationStructureCompatibilityKHR
+#cgo noescape cgoWriteAccelerationStructuresPropertiesKHR
+
 VkResult cgoBuildAccelerationStructuresKHR(PFN_vkBuildAccelerationStructuresKHR fn, VkDevice device, VkDeferredOperationKHR deferredOperation, uint32_t infoCount, VkAccelerationStructureBuildGeometryInfoKHR *pInfos, const VkAccelerationStructureBuildRangeInfoKHR **ppBuildRangeInfos) {
 	return fn(device, deferredOperation, infoCount, pInfos, ppBuildRangeInfos);
 }

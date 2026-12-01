@@ -4,6 +4,8 @@ package khr_external_semaphore_capabilities_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoGetPhysicalDeviceExternalSemaphorePropertiesKHR
+
 void cgoGetPhysicalDeviceExternalSemaphorePropertiesKHR(PFN_vkGetPhysicalDeviceExternalSemaphorePropertiesKHR fn, VkPhysicalDevice physicalDevice, VkPhysicalDeviceExternalSemaphoreInfoKHR *pExternalSemaphoreInfo, VkExternalSemaphorePropertiesKHR *pExternalSemaphoreProperties) {
 	fn(physicalDevice, pExternalSemaphoreInfo, pExternalSemaphoreProperties);
 }

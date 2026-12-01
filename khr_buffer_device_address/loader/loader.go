@@ -4,6 +4,10 @@ package khr_buffer_device_address_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoGetBufferDeviceAddressKHR
+#cgo noescape cgoGetBufferOpaqueCaptureAddressKHR
+#cgo noescape cgoGetDeviceMemoryOpaqueCaptureAddressKHR
+
 VkDeviceAddress cgoGetBufferDeviceAddressKHR(PFN_vkGetBufferDeviceAddressKHR fn, VkDevice device, VkBufferDeviceAddressInfoKHR *pInfo) {
 	return fn(device, pInfo);
 }

@@ -4,6 +4,11 @@ package khr_descriptor_update_template_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoCreateDescriptorUpdateTemplateKHR
+#cgo noescape cgoDestroyDescriptorUpdateTemplateKHR
+#cgo noescape cgoUpdateDescriptorSetWithTemplateKHR
+#cgo noescape cgoCmdPushDescriptorSetWithTemplateKHR
+
 VkResult cgoCreateDescriptorUpdateTemplateKHR(PFN_vkCreateDescriptorUpdateTemplateKHR fn, VkDevice device, VkDescriptorUpdateTemplateCreateInfoKHR *pCreateInfo, VkAllocationCallbacks *pAllocator, VkDescriptorUpdateTemplateKHR *pDescriptorUpdateTemplate) {
 	return fn(device, pCreateInfo, pAllocator, pDescriptorUpdateTemplate);
 }

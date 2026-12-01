@@ -6,6 +6,8 @@ package khr_maintenance3_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoGetDescriptorSetLayoutSupportKHR
+
 void cgoGetDescriptorSetLayoutSupportKHR(PFN_vkGetDescriptorSetLayoutSupportKHR fn, VkDevice device, VkDescriptorSetLayoutCreateInfo *pCreateInfo, VkDescriptorSetLayoutSupportKHR *pSupport) {
 	fn(device, pCreateInfo, pSupport);
 }

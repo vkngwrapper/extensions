@@ -6,6 +6,14 @@ package khr_get_physical_device_properties2_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoGetPhysicalDeviceFeatures2KHR
+#cgo noescape cgoGetPhysicalDeviceFormatProperties2KHR
+#cgo noescape cgoGetPhysicalDeviceImageFormatProperties2KHR
+#cgo noescape cgoGetPhysicalDeviceMemoryProperties2KHR
+#cgo noescape cgoGetPhysicalDeviceProperties2KHR
+#cgo noescape cgoGetPhysicalDeviceQueueFamilyProperties2KHR
+#cgo noescape cgoGetPhysicalDeviceSparseImageFormatProperties2KHR
+
 void cgoGetPhysicalDeviceFeatures2KHR(PFN_vkGetPhysicalDeviceFeatures2KHR fn, VkPhysicalDevice physicalDevice, VkPhysicalDeviceFeatures2KHR *pFeatures) {
 	fn(physicalDevice, pFeatures);
 }

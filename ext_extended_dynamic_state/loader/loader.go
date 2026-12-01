@@ -4,6 +4,19 @@ package ext_extended_dynamic_state_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoCmdBindVertexBuffers2EXT
+#cgo noescape cgoCmdSetCullModeEXT
+#cgo noescape cgoCmdSetDepthBoundsTestEnableEXT
+#cgo noescape cgoCmdSetDepthCompareOpEXT
+#cgo noescape cgoCmdSetDepthTestEnableEXT
+#cgo noescape cgoCmdSetDepthWriteEnableEXT
+#cgo noescape cgoCmdSetFrontFaceEXT
+#cgo noescape cgoCmdSetPrimitiveTopologyEXT
+#cgo noescape cgoCmdSetScissorWithCountEXT
+#cgo noescape cgoCmdSetStencilOpEXT
+#cgo noescape cgoCmdSetStencilTestEnableEXT
+#cgo noescape cgoCmdSetViewportWithCountEXT
+
 void cgoCmdBindVertexBuffers2EXT(PFN_vkCmdBindVertexBuffers2EXT fn,
 	VkCommandBuffer                             commandBuffer,
     uint32_t                                    firstBinding,
@@ -203,7 +216,7 @@ func (c *CLoader) VkCmdSetDepthTestEnable(commandBuffer loader.VkCommandBuffer, 
 		panic("attempt to call extension method vkCmdSetDepthTestEnableEXT when extension not present")
 	}
 
-	C.cgoCmdSetDepthBoundsTestEnableEXT(c.cmdSetDepthTestEnable, (C.VkCommandBuffer)(unsafe.Pointer(commandBuffer)), C.VkBool32(depthTestEnable))
+	C.cgoCmdSetDepthTestEnableEXT(c.cmdSetDepthTestEnable, (C.VkCommandBuffer)(unsafe.Pointer(commandBuffer)), C.VkBool32(depthTestEnable))
 }
 
 func (c *CLoader) VkCmdSetDepthWriteEnable(commandBuffer loader.VkCommandBuffer, depthWriteEnable loader.VkBool32) {

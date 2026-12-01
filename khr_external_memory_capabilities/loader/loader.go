@@ -4,6 +4,8 @@ package khr_external_memory_capabilities_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoGetPhysicalDeviceExternalBufferPropertiesKHR
+
 void cgoGetPhysicalDeviceExternalBufferPropertiesKHR(PFN_vkGetPhysicalDeviceExternalBufferPropertiesKHR fn, VkPhysicalDevice physicalDevice, VkPhysicalDeviceExternalBufferInfoKHR *pExternalBufferInfo, VkExternalBufferPropertiesKHR *pExternalBufferProperties) {
 	fn(physicalDevice, pExternalBufferInfo, pExternalBufferProperties);
 }

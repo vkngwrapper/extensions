@@ -4,6 +4,11 @@ package khr_create_renderpass2_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoCmdBeginRenderPass2KHR
+#cgo noescape cgoCmdEndRenderPass2KHR
+#cgo noescape cgoCmdNextSubpass2KHR
+#cgo noescape cgoCreateRenderPass2KHR
+
 void cgoCmdBeginRenderPass2KHR(PFN_vkCmdBeginRenderPass2KHR fn, VkCommandBuffer commandBuffer, VkRenderPassBeginInfo *pRenderPassBegin, VkSubpassBeginInfoKHR *pSubpassBegininfo) {
 	fn(commandBuffer, pRenderPassBegin, pSubpassBegininfo);
 }
