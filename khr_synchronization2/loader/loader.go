@@ -4,6 +4,13 @@ package khr_synchronization2_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoCmdPipelineBarrier2KHR
+#cgo noescape cgoCmdResetEvent2KHR
+#cgo noescape cgoCmdSetEvent2KHR
+#cgo noescape cgoCmdWaitEvents2KHR
+#cgo noescape cgoCmdWriteTimestamp2KHR
+#cgo noescape cgoQueueSubmit2KHR
+
 void cgoCmdPipelineBarrier2KHR(PFN_vkCmdPipelineBarrier2KHR fn, VkCommandBuffer commandBuffer, VkDependencyInfo *pDependencyInfo) {
 	fn(commandBuffer, pDependencyInfo);
 }

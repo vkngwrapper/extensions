@@ -4,6 +4,13 @@ package khr_copy_commands2_loader
 #include <stdlib.h>
 #include "../../vulkan/vulkan.h"
 
+#cgo noescape cgoCmdBlitImage2KHR
+#cgo noescape cgoCmdCopyBuffer2KHR
+#cgo noescape cgoCmdCopyBufferToImage2KHR
+#cgo noescape cgoCmdCopyImage2KHR
+#cgo noescape cgoCmdCopyImageToBuffer2KHR
+#cgo noescape cgoCmdResolveImage2KHR
+
 void cgoCmdBlitImage2KHR(PFN_vkCmdBlitImage2KHR fn, VkCommandBuffer commandBuffer, VkBlitImageInfo2KHR *pBlitImageInfo) {
 	fn(commandBuffer, pBlitImageInfo);
 }
