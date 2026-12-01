@@ -19,6 +19,7 @@ import (
 	ext_full_screen_exclusive "github.com/vkngwrapper/extensions/v3/ext_full_screen_exclusive"
 	ext_host_query_reset "github.com/vkngwrapper/extensions/v3/ext_host_query_reset"
 	ext_private_data "github.com/vkngwrapper/extensions/v3/ext_private_data"
+	ext_tooling_info "github.com/vkngwrapper/extensions/v3/ext_tooling_info"
 	khr_acceleration_structure "github.com/vkngwrapper/extensions/v3/khr_acceleration_structure"
 	khr_bind_memory2 "github.com/vkngwrapper/extensions/v3/khr_bind_memory2"
 	khr_buffer_device_address "github.com/vkngwrapper/extensions/v3/khr_buffer_device_address"
@@ -153,6 +154,20 @@ func (m *MockLibrary) ExtPrivateData(driver core1_0.DeviceDriver) ext_private_da
 func (mr *MockLibraryMockRecorder) ExtPrivateData(driver any) *gomock.Call {
 	mr.mock.ctrl.T.Helper()
 	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "ExtPrivateData", reflect.TypeOf((*MockLibrary)(nil).ExtPrivateData), driver)
+}
+
+// ExtToolingInfo mocks base method.
+func (m *MockLibrary) ExtToolingInfo(driver core1_0.DeviceDriver) ext_tooling_info.ExtensionDriver {
+	m.ctrl.T.Helper()
+	ret := m.ctrl.Call(m, "ExtToolingInfo", driver)
+	ret0, _ := ret[0].(ext_tooling_info.ExtensionDriver)
+	return ret0
+}
+
+// ExtToolingInfo indicates an expected call of ExtToolingInfo.
+func (mr *MockLibraryMockRecorder) ExtToolingInfo(driver any) *gomock.Call {
+	mr.mock.ctrl.T.Helper()
+	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "ExtToolingInfo", reflect.TypeOf((*MockLibrary)(nil).ExtToolingInfo), driver)
 }
 
 // KhrAccelerationStructure mocks base method.
