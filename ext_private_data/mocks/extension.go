@@ -60,7 +60,7 @@ func (mr *MockExtensionDriverMockRecorder) CreatePrivateDataSlot(allocationCallb
 }
 
 // DestroyPrivateDataSlot mocks base method.
-func (m *MockExtensionDriver) DestroyPrivateDataSlot(privateDataSlot ext_private_data.PrivateDataSlot, allocator loader.AllocationCallbacks) {
+func (m *MockExtensionDriver) DestroyPrivateDataSlot(privateDataSlot ext_private_data.PrivateDataSlot, allocator *loader.AllocationCallbacks) {
 	m.ctrl.T.Helper()
 	m.ctrl.Call(m, "DestroyPrivateDataSlot", privateDataSlot, allocator)
 }
